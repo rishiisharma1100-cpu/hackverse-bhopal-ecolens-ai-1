@@ -1,0 +1,129 @@
+============================================================
+ ECOLENS AI - START HERE  (simple guide / aasan guide)
+============================================================
+
+SABSE AASAN TAREEKA (PERMANENT LINK):
+   Ye link kisi bhi phone/laptop par kholo:
+
+       https://ecolens-ai-1.netlify.app
+
+   YAHI link permanent bhi hai aur install bhi — alag install link nahi hai.
+   Laptop band ho to bhi link chalta rahega. Install karne ke liye:
+       Android : browser menu (3 dots) -> "Install app"
+       iPhone  : Safari -> Share -> "Add to Home Screen"
+       Laptop  : address bar me install icon
+
+   Install hone ke baad app ka naam "EcoLens AI 1" dikhega
+   (purane EcoLens se alag pehchaan ke liye).
+
+
+REAL GEMINI AI (PEHLE SE CONNECTED HAI):
+   App me Gemini 3.5 Flash Lite ki key pehle se built-in hai.
+   Kuch karne ki zaroorat nahi - seedha scan karo, real AI chalega.
+   Agar apni alag key use karni ho: AI Settings -> apni key paste karo.
+   Wahi key usi browser me rehti hai (kabhi server par save nahi hoti).
+   Built-in key par wapas aana ho to AI Settings -> Remove key.
+
+
+APP CHALANE KE 3 TAREEKE
+-----------------------
+
+A) SIRF APNE LAPTOP PAR CHALANA
+   1. "START-ECOLENS.cmd" par double-click karo.
+   2. Black window khulegi - 10 se 20 second wait karo.
+   3. Browser khud khul jayega: http://127.0.0.1:5199
+   4. Black window ko band mat karo. Band karne par app ruk jayegi.
+
+B) DUSRE PHONE / LAPTOP PAR BHEJNA (PERMANENT LINK)
+   Upar wala link https://ecolens-ai-1.netlify.app hi use karo.
+   Ye hamesha chalta hai - laptop on/off hone se koi farak nahi.
+
+   AGAR NAYA BUILD TEST KARNA HO (temporary link):
+   1. "SHARE-ONLINE.cmd" par double-click karo.
+   2. 15 se 20 second wait karo (internet chahiye).
+   3. Ek PEEELA link aayega, jaise:
+         https://something.trycloudflare.com
+      Woh link apne aap clipboard me copy ho jata hai.
+   4. Us link ko WhatsApp / email par kisi ko bhej do.
+
+   ZAROORI BAAT:
+   Temporary tunnel link tab tak hi chalta hai jab tak SHARE-ONLINE
+   wali black window khuli hai. Permanent link ke liye upar wala
+   Netlify link use karo.
+
+C) BINA INTERNET KE FILE BHEJNI HO
+   "dist-offline" folder me "EcoLens-AI.html" file hai.
+   Sirf wahi 1 file WhatsApp/email par bhej do.
+   Double-click karne par kisi bhi browser me khul jayegi - offline chalegi.
+   (Home screen par install nahi hoti, lekin app poora kaam karta hai.)
+
+
+SCAN KAISE KARE (3 STEP)
+------------------------
+   1. Photo upload karo, ya camera se photo lo, ya item ka naam likho.
+   2. Scan button dabao.
+   3. Result me milega:
+        - Kaunsa bin (rang ke saath) - Recycle / Compost / Trash / E-Waste / Drop-off
+        - 3-4 steps me kya karna hai (tick karte jao)
+        - Common mistake (log kahan galti karte hain)
+        - Upcycle idea (kya naya bana sakte ho)
+        - CO2 saved (kitna carbon bacha)
+
+
+LIVE GEMINI MODE
+----------------
+   Sabse aasan: App -> AI Settings (gear icon / "Connect Gemini") ->
+   apni free key paste karo -> Save. Bas, turant live ho jayega.
+   Key yahan se lo: https://aistudio.google.com/apikey
+
+   (Developer option) Build-time key chahiye to .env me likho:
+        VITE_GEMINI_API_KEY=apni_key_yahan
+   Phir dobara build karo: npm run build
+
+   Key ke bina app "Demo Fallback Mode" me chalti hai - saare features
+   chalte hain, bas answers demo analyzer se aate hain.
+
+
+PROBLEM HO TO (TROUBLESHOOTING)
+-------------------------------
+   * "Node.js not found"
+       -> https://nodejs.org se LTS install karo, phir double-click karo.
+
+   * Phone par site nahi khulti
+       -> Laptop aur phone SAME Wi-Fi par hone chahiye.
+       -> Windows Firewall me Node.js ko "Private networks" allow karo.
+
+   * Share link nahi bana / "public link not running"
+       -> Internet check karo. VPN / antivirus firewall band karke try karo.
+       -> SHARE-ONLINE.cmd dobara chalao.
+
+   * Live Gemini kaam nahi kar raha
+       -> App -> AI Settings kholo, key dobara paste karke Save karo.
+       -> Key https://aistudio.google.com/apikey se free milti hai.
+       -> "Live Gemini" badge dikhna chahiye. Demo Mode matlab key nahi hai.
+
+   * Purana version dikh raha hai
+       -> Browser me Ctrl + Shift + R (hard refresh) dabao.
+
+   * Camera nahi chal raha
+       -> Camera sirf HTTPS link par chalta hai. SHARE-ONLINE.cmd se bana
+          link use karo (http:// wale LAN link par camera block hota hai).
+
+   * Black window galti se band ho gayi
+       -> Koi baat nahi, START-ECOLENS.cmd ya SHARE-ONLINE.cmd dobara chalao.
+
+
+FOLDER ME KYA HAI
+-----------------
+   START-ECOLENS.cmd     -> laptop par app chalao (offline install)
+   SHARE-ONLINE.cmd      -> temporary HTTPS link (naya build test karne ke liye)
+   https://ecolens-ai-1.netlify.app -> PERMANENT public link (hamesha chalta hai)
+   START-HERE.txt        -> yahi simple guide
+   README.md             -> detailed technical documentation
+   dist\                 -> ready app (build output)
+   dist-offline\         -> 1-file offline app (share ke liye)
+   src\                  -> source code
+   public\               -> icons, manifest, service worker
+   tools\cloudflared.exe -> secure tunnel helper (share link banata hai)
+
+App: React + Vite + TypeScript + Tailwind CSS 4 + Gemini 3.5 Flash Lite

@@ -1,0 +1,71 @@
+﻿EcoLens AI 1 - complete file structure (generated) 2026-12-08
+[DIR]  .vscode
+    [FILE] extensions.json
+    [FILE] launch.json
+    [FILE] settings.json
+    [FILE] tasks.json
+[DIR]  public
+    [DIR]  icons
+        [FILE] apple-touch-icon.png
+        [FILE] icon-192.png
+        [FILE] icon-192-maskable.png
+        [FILE] icon-512.png
+        [FILE] icon-512-maskable.png
+    [FILE] manifest.webmanifest
+    [FILE] robots.txt
+    [FILE] sw.js
+[DIR]  scripts
+    [FILE] build-single-file.mjs
+    [FILE] share-online.ps1
+[DIR]  src
+    [DIR]  components
+        [FILE] BinGuide.tsx
+        [FILE] ErrorBoundary.tsx
+        [FILE] GeminiSettings.tsx
+        [FILE] HowItWorks.tsx
+        [FILE] InstallPrompt.tsx
+        [FILE] Login.tsx
+        [FILE] Navbar.tsx
+        [FILE] RecentScans.tsx
+        [FILE] ResultPanel.tsx
+        [FILE] ScannerCard.tsx
+        [FILE] ShareApp.tsx
+    [DIR]  data
+        [FILE] binGuide.ts
+        [FILE] samplePresets.ts
+    [DIR]  services
+        [FILE] fallbackAnalysis.ts
+        [FILE] geminiService.ts
+    [DIR]  types
+        [FILE] auth.ts
+        [FILE] waste.ts
+    [DIR]  utils
+        [FILE] auth.ts
+        [FILE] categoryTheme.ts
+        [FILE] format.ts
+        [FILE] geminiKey.ts
+        [FILE] imageHelper.ts
+        [FILE] pwa.ts
+        [FILE] storage.ts
+    [FILE] App.tsx
+    [FILE] index.css
+    [FILE] main.tsx
+    [FILE] vite-env.d.ts
+[FILE] .env
+[FILE] .env.example
+[FILE] .gitignore
+[FILE] ecolens.ico
+[FILE] EcoLens-AI-1-COMPLETE-CODE.md
+[FILE] index.html
+[FILE] INSTALL-LINK.txt
+[FILE] package.json
+[FILE] package-lock.json
+[FILE] README.md
+[FILE] SHARE-ONLINE.cmd
+[FILE] START-ECOLENS.cmd
+[FILE] START-HERE.txt
+[FILE] tsconfig.app.json
+[FILE] tsconfig.json
+[FILE] tsconfig.node.json
+[FILE] vite.config.ts
+[FILE] VS-CODE-RUN.md

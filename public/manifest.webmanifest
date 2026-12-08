@@ -1,0 +1,57 @@
+{
+  "id": "/",
+  "name": "EcoLens AI 1 - Waste Sorting Assistant",
+  "short_name": "EcoLens AI 1",
+  "description": "Snap or describe any waste item and get the right bin, prep steps, a common mistake to avoid and an upcycle idea - powered by Gemini 3.5 Flash Lite vision.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050b08",
+  "theme_color": "#050b08",
+  "categories": ["utilities", "education", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan an item",
+      "short_name": "Scan",
+      "description": "Jump straight to the waste scanner",
+      "url": "/#scanner",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Which bin?",
+      "short_name": "Bin guide",
+      "description": "Open the five-bin reference guide",
+      "url": "/#bin-guide",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

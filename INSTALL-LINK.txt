@@ -1,0 +1,11 @@
+﻿EcoLens AI 1 - permanent + install link
+=======================================
+
+https://ecolens-ai-1.netlify.app
+
+Android (Chrome): menu (three dots) -> Install app
+iPhone (Safari): Share -> Add to Home Screen
+Laptop (Chrome/Edge): install icon in the address bar
+
+Real Gemini 3.5 Flash Lite is built in. This link works even when this computer is off.
+Portable offline demo: dist-offline\EcoLens-AI.html (double-click)
