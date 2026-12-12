@@ -9,3 +9,7 @@ Laptop (Chrome/Edge): install icon in the address bar
 
 Real Gemini 3.5 Flash Lite is built in. This link works even when this computer is off.
 Portable offline demo: dist-offline\EcoLens-AI.html (double-click)
+
+GitHub repo:      https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1
+Ready-to-run ZIP: https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest
+(GitHub "Code -> Download ZIP" = source only. Release ZIP = source + dist + offline HTML.)

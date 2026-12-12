@@ -17,6 +17,19 @@ SABSE AASAN TAREEKA (PERMANENT LINK):
    (purane EcoLens se alag pehchaan ke liye).
 
 
+GITHUB SE READY-TO-RUN APP DOWNLOAD KARNA HO:
+   Repo:  https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1
+   ZIP:   https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest
+
+   ZIP ke andar:
+     - dist-offline\EcoLens-AI.html -> double-click, turant offline app
+     - dist\                        -> ready website build
+     - src\                         -> poora source code
+
+   Note: GitHub ke "Code -> Download ZIP" me sirf source hota hai (dist nahi).
+   Ready-to-run app ke liye upar wala Release ZIP download karein.
+
+
 REAL GEMINI AI (PEHLE SE CONNECTED HAI):
    App me Gemini 3.5 Flash Lite ki key pehle se built-in hai.
    Kuch karne ki zaroorat nahi - seedha scan karo, real AI chalega.
@@ -120,10 +133,10 @@ FOLDER ME KYA HAI
    https://ecolens-ai-1.netlify.app -> PERMANENT public link (hamesha chalta hai)
    START-HERE.txt        -> yahi simple guide
    README.md             -> detailed technical documentation
-   dist\                 -> ready app (build output)
-   dist-offline\         -> 1-file offline app (share ke liye)
+   dist\                 -> ready app (release ZIP me included)
+   dist-offline\         -> 1-file offline app (release ZIP me included)
    src\                  -> source code
    public\               -> icons, manifest, service worker
-   tools\cloudflared.exe -> secure tunnel helper (share link banata hai)
+   tools\cloudflared.exe -> sirf Desktop developer package me (release ZIP me nahi)
 
 App: React + Vite + TypeScript + Tailwind CSS 4 + Gemini 3.5 Flash Lite

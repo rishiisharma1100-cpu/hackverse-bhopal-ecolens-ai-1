@@ -78,9 +78,7 @@ EcoLens AI 1/
 └─ INSTALL-LINK.txt          permanent + install link
 ```
 
-**Files shown below:** 50 files, 7148 lines of app code.
-
-**Not found in this copy:** INSTALL-LINK.txt
+**Files shown below:** 52 files, 7196 lines of app code.
 
 ---
 
@@ -107,6 +105,7 @@ Android: Chrome menu -> Install app. iPhone: Safari -> Share -> Add to Home Scre
 ---
 
 # 0. Assets (icons)
+- `ecolens.ico` - Windows app icon.
 - `public/icons/icon-192.png` - PWA icon 192x192.
 - `public/icons/icon-512.png` - PWA icon 512x512.
 - `public/icons/icon-192-maskable.png` - Maskable PWA icon 192x192.
@@ -7075,7 +7074,7 @@ dist-ssr
 ## README.md
 
 **Role:** Project file.  
-**Size:** 389 lines
+**Size:** 408 lines
 
 ```md
 # EcoLens AI 🌿
@@ -7098,6 +7097,25 @@ This link works on any phone or laptop, even when your own computer is off, and 
 an app from the browser. **Real Gemini analysis is already built in** — just open the link and scan;
 no key is needed. If you ever want to use a different Gemini key, open **AI Settings** (gear icon in
 the header) and paste your own; it overrides the built-in key for that browser only.
+
+**GitHub repository:** <https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1>
+
+## 📦 Download the ready-to-run ZIP
+
+The GitHub **Code -> Download ZIP** button gives you the complete source. If you want a package that
+works without installing anything, download the latest release ZIP:
+
+**<https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest>**
+
+Inside the release ZIP:
+
+| Path | What it is |
+| --- | --- |
+| `dist-offline/EcoLens-AI.html` | Double-click to run the full app offline - no Node, no install |
+| `dist/` | Ready-to-deploy production website build |
+| `src/`, `public/`, configs | Complete source code used for the build |
+
+The **live app** is always available at <https://ecolens-ai-1.netlify.app>.
 
 ---
 
@@ -7471,7 +7489,7 @@ items.
 ## START-HERE.txt
 
 **Role:** Plain-language quick guide (Hinglish).  
-**Size:** 130 lines
+**Size:** 143 lines
 
 ```text
 ============================================================
@@ -7491,6 +7509,19 @@ SABSE AASAN TAREEKA (PERMANENT LINK):
 
    Install hone ke baad app ka naam "EcoLens AI 1" dikhega
    (purane EcoLens se alag pehchaan ke liye).
+
+
+GITHUB SE READY-TO-RUN APP DOWNLOAD KARNA HO:
+   Repo:  https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1
+   ZIP:   https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest
+
+   ZIP ke andar:
+     - dist-offline\EcoLens-AI.html -> double-click, turant offline app
+     - dist\                        -> ready website build
+     - src\                         -> poora source code
+
+   Note: GitHub ke "Code -> Download ZIP" me sirf source hota hai (dist nahi).
+   Ready-to-run app ke liye upar wala Release ZIP download karein.
 
 
 REAL GEMINI AI (PEHLE SE CONNECTED HAI):
@@ -7596,12 +7627,35 @@ FOLDER ME KYA HAI
    https://ecolens-ai-1.netlify.app -> PERMANENT public link (hamesha chalta hai)
    START-HERE.txt        -> yahi simple guide
    README.md             -> detailed technical documentation
-   dist\                 -> ready app (build output)
-   dist-offline\         -> 1-file offline app (share ke liye)
+   dist\                 -> ready app (release ZIP me included)
+   dist-offline\         -> 1-file offline app (release ZIP me included)
    src\                  -> source code
    public\               -> icons, manifest, service worker
-   tools\cloudflared.exe -> secure tunnel helper (share link banata hai)
+   tools\cloudflared.exe -> sirf Desktop developer package me (release ZIP me nahi)
 
 App: React + Vite + TypeScript + Tailwind CSS 4 + Gemini 3.5 Flash Lite
+```
+
+## INSTALL-LINK.txt
+
+**Role:** Permanent + install link and install steps.  
+**Size:** 16 lines
+
+```text
+﻿EcoLens AI 1 - permanent + install link
+=======================================
+
+https://ecolens-ai-1.netlify.app
+
+Android (Chrome): menu (three dots) -> Install app
+iPhone (Safari): Share -> Add to Home Screen
+Laptop (Chrome/Edge): install icon in the address bar
+
+Real Gemini 3.5 Flash Lite is built in. This link works even when this computer is off.
+Portable offline demo: dist-offline\EcoLens-AI.html (double-click)
+
+GitHub repo:      https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1
+Ready-to-run ZIP: https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest
+(GitHub "Code -> Download ZIP" = source only. Release ZIP = source + dist + offline HTML.)
 ```
 

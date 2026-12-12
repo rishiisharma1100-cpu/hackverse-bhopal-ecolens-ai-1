@@ -19,6 +19,25 @@ an app from the browser. **Real Gemini analysis is already built in** — just o
 no key is needed. If you ever want to use a different Gemini key, open **AI Settings** (gear icon in
 the header) and paste your own; it overrides the built-in key for that browser only.
 
+**GitHub repository:** <https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1>
+
+## 📦 Download the ready-to-run ZIP
+
+The GitHub **Code -> Download ZIP** button gives you the complete source. If you want a package that
+works without installing anything, download the latest release ZIP:
+
+**<https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest>**
+
+Inside the release ZIP:
+
+| Path | What it is |
+| --- | --- |
+| `dist-offline/EcoLens-AI.html` | Double-click to run the full app offline - no Node, no install |
+| `dist/` | Ready-to-deploy production website build |
+| `src/`, `public/`, configs | Complete source code used for the build |
+
+The **live app** is always available at <https://ecolens-ai-1.netlify.app>.
+
 ---
 
 ## Why this matters
