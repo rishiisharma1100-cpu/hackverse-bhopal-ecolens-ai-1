@@ -11,7 +11,7 @@
  * - Cross-origin requests (Gemini API) are never intercepted or cached.
  */
 
-const VERSION = "ecolens-v13";
+const VERSION = "ecolens-v14";
 const CACHE = `${VERSION}-app`;
 
 async function cacheIndexAndAssets() {
