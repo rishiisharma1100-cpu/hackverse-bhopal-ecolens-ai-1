@@ -36,6 +36,12 @@ Inside the release ZIP:
 | `dist/` | Ready-to-deploy production website build |
 | `src/`, `public/`, configs | Complete source code used for the build |
 
+**About the API key in the download:** the live link below has Gemini built in, so it needs no key.
+To keep this public repository safe, the downloadable ZIP is built **without** a Gemini API key. It
+runs the offline fallback engine out of the box, and you can enable live Gemini by opening **AI
+Settings** and pasting your own free key from
+<https://aistudio.google.com/apikey> (stored only in that browser).
+
 The **live app** is always available at <https://ecolens-ai-1.netlify.app>.
 
 ---

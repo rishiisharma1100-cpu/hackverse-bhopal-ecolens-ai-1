@@ -78,7 +78,7 @@ EcoLens AI 1/
 └─ INSTALL-LINK.txt          permanent + install link
 ```
 
-**Files shown below:** 52 files, 7196 lines of app code.
+**Files shown below:** 52 files, 7212 lines of app code.
 
 ---
 
@@ -7074,7 +7074,7 @@ dist-ssr
 ## README.md
 
 **Role:** Project file.  
-**Size:** 408 lines
+**Size:** 414 lines
 
 ```md
 # EcoLens AI 🌿
@@ -7114,6 +7114,12 @@ Inside the release ZIP:
 | `dist-offline/EcoLens-AI.html` | Double-click to run the full app offline - no Node, no install |
 | `dist/` | Ready-to-deploy production website build |
 | `src/`, `public/`, configs | Complete source code used for the build |
+
+**About the API key in the download:** the live link below has Gemini built in, so it needs no key.
+To keep this public repository safe, the downloadable ZIP is built **without** a Gemini API key. It
+runs the offline fallback engine out of the box, and you can enable live Gemini by opening **AI
+Settings** and pasting your own free key from
+<https://aistudio.google.com/apikey> (stored only in that browser).
 
 The **live app** is always available at <https://ecolens-ai-1.netlify.app>.
 
@@ -7489,7 +7495,7 @@ items.
 ## START-HERE.txt
 
 **Role:** Plain-language quick guide (Hinglish).  
-**Size:** 143 lines
+**Size:** 149 lines
 
 ```text
 ============================================================
@@ -7523,13 +7529,19 @@ GITHUB SE READY-TO-RUN APP DOWNLOAD KARNA HO:
    Note: GitHub ke "Code -> Download ZIP" me sirf source hota hai (dist nahi).
    Ready-to-run app ke liye upar wala Release ZIP download karein.
 
+   Release ZIP me API key jaan-boojh kar nahi daali gayi (public repo safe
+   rakhne ke liye). Offline app bina key bhi chalta hai (offline engine).
+   Live Gemini chahiye to AI Settings -> apni free key paste karein:
+   https://aistudio.google.com/apikey
 
-REAL GEMINI AI (PEHLE SE CONNECTED HAI):
-   App me Gemini 3.5 Flash Lite ki key pehle se built-in hai.
-   Kuch karne ki zaroorat nahi - seedha scan karo, real AI chalega.
+
+REAL GEMINI AI:
+   LIVE LINK par Gemini 3.5 Flash Lite ki key pehle se built-in hai:
+       https://ecolens-ai-1.netlify.app
+   Wahan kuch karne ki zaroorat nahi - seedha scan karo, real AI chalega.
    Agar apni alag key use karni ho: AI Settings -> apni key paste karo.
    Wahi key usi browser me rehti hai (kabhi server par save nahi hoti).
-   Built-in key par wapas aana ho to AI Settings -> Remove key.
+   Downloaded/offline package me live AI ke liye apni key daalni hogi.
 
 
 APP CHALANE KE 3 TAREEKE
@@ -7639,7 +7651,7 @@ App: React + Vite + TypeScript + Tailwind CSS 4 + Gemini 3.5 Flash Lite
 ## INSTALL-LINK.txt
 
 **Role:** Permanent + install link and install steps.  
-**Size:** 16 lines
+**Size:** 20 lines
 
 ```text
 ﻿EcoLens AI 1 - permanent + install link
@@ -7651,8 +7663,12 @@ Android (Chrome): menu (three dots) -> Install app
 iPhone (Safari): Share -> Add to Home Screen
 Laptop (Chrome/Edge): install icon in the address bar
 
-Real Gemini 3.5 Flash Lite is built in. This link works even when this computer is off.
+Real Gemini 3.5 Flash Lite is built in on this live link. It works even when this computer is off.
 Portable offline demo: dist-offline\EcoLens-AI.html (double-click)
+
+The public release ZIP is built without an API key so the repository stays safe. The offline copy
+works out of the box with the offline engine; for live Gemini, open AI Settings and paste your own
+free key from https://aistudio.google.com/apikey (stored only in that browser).
 
 GitHub repo:      https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1
 Ready-to-run ZIP: https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest

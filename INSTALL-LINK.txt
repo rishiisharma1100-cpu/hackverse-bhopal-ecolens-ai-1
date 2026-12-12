@@ -7,8 +7,12 @@ Android (Chrome): menu (three dots) -> Install app
 iPhone (Safari): Share -> Add to Home Screen
 Laptop (Chrome/Edge): install icon in the address bar
 
-Real Gemini 3.5 Flash Lite is built in. This link works even when this computer is off.
+Real Gemini 3.5 Flash Lite is built in on this live link. It works even when this computer is off.
 Portable offline demo: dist-offline\EcoLens-AI.html (double-click)
+
+The public release ZIP is built without an API key so the repository stays safe. The offline copy
+works out of the box with the offline engine; for live Gemini, open AI Settings and paste your own
+free key from https://aistudio.google.com/apikey (stored only in that browser).
 
 GitHub repo:      https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1
 Ready-to-run ZIP: https://github.com/rishiisharma1100-cpu/hackverse-bhopal-ecolens-ai-1/releases/latest

@@ -29,13 +29,19 @@ GITHUB SE READY-TO-RUN APP DOWNLOAD KARNA HO:
    Note: GitHub ke "Code -> Download ZIP" me sirf source hota hai (dist nahi).
    Ready-to-run app ke liye upar wala Release ZIP download karein.
 
+   Release ZIP me API key jaan-boojh kar nahi daali gayi (public repo safe
+   rakhne ke liye). Offline app bina key bhi chalta hai (offline engine).
+   Live Gemini chahiye to AI Settings -> apni free key paste karein:
+   https://aistudio.google.com/apikey
 
-REAL GEMINI AI (PEHLE SE CONNECTED HAI):
-   App me Gemini 3.5 Flash Lite ki key pehle se built-in hai.
-   Kuch karne ki zaroorat nahi - seedha scan karo, real AI chalega.
+
+REAL GEMINI AI:
+   LIVE LINK par Gemini 3.5 Flash Lite ki key pehle se built-in hai:
+       https://ecolens-ai-1.netlify.app
+   Wahan kuch karne ki zaroorat nahi - seedha scan karo, real AI chalega.
    Agar apni alag key use karni ho: AI Settings -> apni key paste karo.
    Wahi key usi browser me rehti hai (kabhi server par save nahi hoti).
-   Built-in key par wapas aana ho to AI Settings -> Remove key.
+   Downloaded/offline package me live AI ke liye apni key daalni hogi.
 
 
 APP CHALANE KE 3 TAREEKE
